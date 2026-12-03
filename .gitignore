@@ -1,0 +1,6 @@
+node_modules/
+output/
+run-outputs/
+*.log
+test-screenshots/
+screenshots/
